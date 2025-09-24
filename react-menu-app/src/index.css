@@ -1,0 +1,45 @@
+/* Sørg for at html, body og root fyller skjermen */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* 
+body {
+  position: relative; 
+  background-color: black;
+  background-image: 
+    url('./assets/potetgutta.jpeg'),
+    url('./assets/potetgutta.jpeg'),
+    url('./assets/potetgutta.jpeg'),
+    url('./assets/potetgutta.jpeg'),
+    url('./assets/potetgutta.jpeg');
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat;
+  background-size: 
+    120px, 100px, 140px, 110px, 130px;  
+  background-position: 
+    90% 10%,   
+    10% 30%,   
+    85% 55%,   
+    15% 75%,   
+    88% 90%;   
+}
+*/
+
+
+/* Mørkt filter oppå bakgrunnen */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.88); /* mørkere filter */
+  z-index: 0; /* ligger over bakgrunn, men under innhold */
+}
+
+/* Sørg for at alt innhold ligger foran filteret */
+body * {
+  position: relative;
+  z-index: 1;
+}

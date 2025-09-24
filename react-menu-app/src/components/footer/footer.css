@@ -1,0 +1,44 @@
+.footer {
+    background-color: #1e1e1e;
+    color: #bbb;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid #333;
+  }
+  
+  .footer p {
+    margin: 5px 0;
+  }
+  
+  .footer-links {
+    margin-top: 10px;
+  }
+  
+  .footer-links a {
+    color: #f1c40f; /* gul highlight som matcher navbaren din */
+    margin: 0 10px;
+    text-decoration: none;
+  }
+  
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
+
+  /* Sørger for at body og html fyller hele høyden */
+html, body, #root {
+    height: 100%;
+    margin: 0;
+  }
+  
+  /* App-container blir en flexbox med kolonner */
+  #root {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Gjør at main-innholdet tar all ledig plass */
+  .main-content {
+    flex: 1;
+  }
+  
